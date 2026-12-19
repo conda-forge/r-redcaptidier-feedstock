@@ -3,7 +3,7 @@
 
 package:
   name: r-redcaptidier
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: dc07447a415a4e10a7b7f6a669d969acec6c82d8b670929ff0f702524b410614
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
